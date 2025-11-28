@@ -6,6 +6,9 @@ import { CategoriesModule } from './categories/categories.module';
 import { ProductsModule } from './products/products.module';
 import { CartModule } from './cart/cart.module';
 import { InvoiceModule } from './invoice/invoice.module';
+import { UsersModule } from './users/users.module';
+import { AuthModule } from './auth/auth.module';
+import { OrdersModule } from './orders/orders.module';
 
 @Module({
     imports: [
@@ -23,6 +26,9 @@ import { InvoiceModule } from './invoice/invoice.module';
         CategoriesModule,
         CartModule,
         InvoiceModule,
+        UsersModule,
+        AuthModule,
+        OrdersModule,
     ],
     controllers: [AppController],
     providers: [AppService],
